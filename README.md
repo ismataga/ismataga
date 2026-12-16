@@ -1,20 +1,23 @@
-# Hi, I'm Ismat Aghamirzayev 👋
+# Ismat Aghamirzayev
 
-**Java Backend Developer** · Baku, Azerbaijan
+**Java Software Engineer** · Baku, Azerbaijan
 
-I build backend services with Java and Spring Boot. My work includes integrating payment systems and education platforms. I also write teaching examples in Azerbaijani to show how different authentication methods work in Spring Security.
+I build backend services for **mygov Business** at the **Innovation and Digital Development Agency (IDDA)**. I connect government agencies through APIs and use Camunda BPMN to automate the steps businesses follow when applying for public services.
 
-## Selected projects
+## Experience
 
-- **[Spring Security demos](https://github.com/ismataga/spring-security-demo/tree/main/spring-security-teaching-repo)** — Compare HTTP Basic, JWT with rotating refresh tokens, and Google sign-in with OpenID Connect across the same endpoints.
-- **[EasyBank microservices](https://github.com/ismataga/microservice-easyBank/tree/master/section_14)** — Explore how services for accounts, cards, and loans work together with an API gateway, service discovery, and centralized configuration.
-- **[Product service with gRPC](https://github.com/ismataga/product-service-gRPC)** — See how a Spring Boot application uses Protocol Buffers to define a gRPC discount service.
+- **Cybernet** · Built event-driven microservices for Azerbaijan’s tax systems using Java, Spring Boot, and Kafka. Deployed services on Kubernetes and automated workflows with Camunda Zeebe.
+- **GoldenPay** · Integrated payment processors and developed recurring payments and wallet withdrawals for a platform serving over 500,000 users. Helped migrate the platform from a monolith to microservices.
+- **EdTech** · Built authentication, course enrollment, and payment features for education platforms using Spring Boot, PostgreSQL, Redis, and Next.js.
 
-## Technologies
+## Technical skills
 
-- **Backend** · Java, Spring Boot, Spring Security, Spring Data JPA, REST, gRPC
-- **Data** · PostgreSQL, MySQL, Redis, Elasticsearch
-- **Tools** · Docker, Jenkins, Git, Linux, Postman
+| Area | Technologies |
+| --- | --- |
+| Backend | Java, Spring Boot, Spring Security, JPA, Hibernate, REST, SOAP |
+| Messaging and workflows | Kafka, RabbitMQ, Camunda, Zeebe, BPMN |
+| Data | PostgreSQL, MySQL, Redis, Liquibase |
+| Deployment and monitoring | Docker, Kubernetes, GitLab CI/CD, ELK Stack, Grafana |
 
 ## Contact
 
